@@ -1,0 +1,14 @@
+{
+  "name": "weather-server",
+  "title": "Weather Server",
+  "version": "1.2.0",
+  "description": "Provides current weather conditions and forecasts.",
+  "websiteUrl": "https://example.com/weather",
+  "icons": [
+    {
+      "src": "https://example.com/weather-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["48x48"]
+    }
+  ]
+}

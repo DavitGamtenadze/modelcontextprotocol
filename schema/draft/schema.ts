@@ -886,6 +886,12 @@ export interface ServerCapabilities {
 /**
  * An optionally-sized icon that can be displayed in a user interface.
  *
+ * @example Sized PNG icon
+ * {@includeCode ./examples/Icon/sized-png-icon.json}
+ *
+ * @example Scalable SVG icon for a dark theme
+ * {@includeCode ./examples/Icon/scalable-svg-icon-for-dark-theme.json}
+ *
  * @category Common Types
  */
 export interface Icon {
@@ -971,6 +977,9 @@ export interface BaseMetadata {
 
 /**
  * Describes the MCP implementation.
+ *
+ * @example Server implementation with an icon
+ * {@includeCode ./examples/Implementation/server-implementation-with-icon.json}
  *
  * @category `server/discover`
  */
@@ -1700,6 +1709,9 @@ export type Role = "user" | "assistant";
  * This is similar to {@link SamplingMessage}, but also supports the embedding of
  * resources from the MCP server.
  *
+ * @example User message with text content
+ * {@includeCode ./examples/PromptMessage/user-message-with-text-content.json}
+ *
  * @category `prompts/get`
  */
 export interface PromptMessage {
@@ -2281,6 +2293,9 @@ export type SamplingMessageContentBlock =
 
 /**
  * Optional annotations for the client. The client can use annotations to inform how objects are used or displayed
+ *
+ * @example Annotations for a user audience
+ * {@includeCode ./examples/Annotations/annotations-for-user-audience.json}
  *
  * @category Common Types
  */
